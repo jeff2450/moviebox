@@ -145,14 +145,41 @@ class QRScanner:
     def initialize(self):
         # Try multiple camera IDs if the default fails
         for cam_id in [self.config["camera_id"], 0, 1]:
-            self.camera = cv2.VideoCapture(cam_id)
+            # On Windows, try DirectShow backend first (more reliable than MSMF)
+            if sys.platform == "win32":
+                self.camera = cv2.VideoCapture(cam_id, cv2.CAP_DSHOW)
+            else:
+                self.camera = cv2.VideoCapture(cam_id)
+
             if self.camera.isOpened():
-                # Set a reasonable resolution for QR scanning
-                self.camera.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
-                self.camera.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
-                self.logger.info(f"Camera initialized (ID: {cam_id})")
-                return True
-            self.camera.release()
+                # Give Windows camera more time to initialize
+                time.sleep(1)
+
+                # Set camera properties BEFORE reading frames
+                self.camera.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
+                self.camera.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
+                self.camera.set(cv2.CAP_PROP_FPS, 15)
+                self.camera.set(cv2.CAP_PROP_BUFFERSIZE, 1)
+
+                # Prime the camera with test reads until we get a good frame
+                success = False
+                for attempt in range(10):
+                    ret, frame = self.camera.read()
+                    if ret and frame is not None:
+                        self.logger.info(f"Camera initialized (ID: {cam_id}, attempt {attempt+1})")
+                        success = True
+                        break
+                    time.sleep(0.2)
+
+                if success:
+                    return True
+
+                # If priming failed, release and try next camera
+                self.camera.release()
+                time.sleep(0.5)
+                continue
+            else:
+                self.camera.release()
 
         self.logger.error("Cannot open any camera.")
         return False
@@ -171,29 +198,18 @@ class QRScanner:
         last_detected = ""
         cooldown_until = 0
         frame_count = 0
+        frame_lock = threading.Lock()
+        current_frame = None
+        detection_thread = None
 
-        while self.running:
-            ret, frame = self.camera.read()
-            if not ret:
-                self.logger.warn("Camera read failed — retrying...")
-                time.sleep(0.5)
-                continue
-
-            frame_count += 1
-
-            # Draw guide
-            h, w = frame.shape[:2]
-            cx, cy = w // 2, h // 2
-            box_size = min(w, h) // 2
-            top_left = (cx - box_size // 2, cy - box_size // 2)
-            bottom_right = (cx + box_size // 2, cy + box_size // 2)
-            cv2.rectangle(frame, top_left, bottom_right, (0, 255, 0), 2)
-            cv2.putText(frame, "Align QR code here - 'q' to quit",
-                        (10, h - 15), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 0), 2)
-
-            now = time.time()
-            if now >= cooldown_until:
+        def detect_qr_thread(frame, detect_pyzbar=False):
+            nonlocal last_detected, cooldown_until
+            try:
                 qr_data = None
+                now = time.time()
+
+                if now < cooldown_until:
+                    return
 
                 # Try OpenCV's QRCodeDetector first (fast, built-in)
                 try:
@@ -202,28 +218,19 @@ class QRScanner:
                         for info in decoded_info:
                             if info and info.strip():
                                 qr_data = info.strip()
-                                # Draw detection box
-                                if points is not None and len(points) > 0:
-                                    for pts in points:
-                                        pts = pts.astype(int)
-                                        cv2.polylines(frame, [pts], True, (0, 255, 0), 3)
                                 break
                 except Exception:
                     pass
 
-                # Fallback: try pyzbar (slower but sometimes catches what OpenCV misses)
-                if not qr_data:
+                # Fallback: try pyzbar only if enabled (slower)
+                if not qr_data and detect_pyzbar:
                     try:
                         gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
-                        # Try multiple preprocessing approaches
-                        # 1. Direct grayscale
                         barcodes = decode(gray)
                         if not barcodes:
-                            # 2. Thresholded
                             _, thresh = cv2.threshold(gray, 128, 255, cv2.THRESH_BINARY)
                             barcodes = decode(thresh)
                         if not barcodes:
-                            # 3. Inverted threshold (white QR on dark bg)
                             _, thresh_inv = cv2.threshold(gray, 128, 255, cv2.THRESH_BINARY_INV)
                             barcodes = decode(thresh_inv)
 
@@ -231,9 +238,6 @@ class QRScanner:
                             data = barcode.data.decode("utf-8").strip()
                             if data:
                                 qr_data = data
-                                # Draw polygon
-                                pts = [np.array([p]) for p in barcode.polygon]
-                                cv2.polylines(frame, pts, True, (0, 255, 0), 3)
                                 break
                     except Exception:
                         pass
@@ -249,15 +253,55 @@ class QRScanner:
                         daemon=True
                     ).start()
 
+            except Exception as e:
+                self.logger.warn(f"QR detection error: {e}")
+
+        detect_every = 3  # Run detection every 3 frames to keep display smooth
+        frame_skip = 0
+
+        while self.running:
+            ret, frame = self.camera.read()
+            if not ret:
+                self.logger.warn("Camera read failed — retrying...")
+                time.sleep(0.1)
+                continue
+
+            frame_count += 1
+
+            # Draw guide
+            h, w = frame.shape[:2]
+            cx, cy = w // 2, h // 2
+            box_size = min(w, h) // 2
+            top_left = (cx - box_size // 2, cy - box_size // 2)
+            bottom_right = (cx + box_size // 2, cy + box_size // 2)
+            cv2.rectangle(frame, top_left, bottom_right, (0, 255, 0), 2)
+            cv2.putText(frame, "Align QR code here - 'q' to quit",
+                        (10, h - 15), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 0), 2)
+
+            # Run QR detection in background thread every N frames
+            frame_skip += 1
+            if frame_skip >= detect_every:
+                # Wait for previous detection to finish if still running
+                if detection_thread and detection_thread.is_alive():
+                    detection_thread.join(timeout=0.5)
+
+                detection_thread = threading.Thread(
+                    target=detect_qr_thread,
+                    args=(frame.copy(), frame_skip > 6),  # Try pyzbar every 6+ frames
+                    daemon=True
+                )
+                detection_thread.start()
+                frame_skip = 0
+
             cv2.imshow("MovieBox QR Hunter", frame)
-            key = cv2.waitKey(1) & 0xFF
+            key = cv2.waitKey(30) & 0xFF  # Wait 30ms instead of 1ms to reduce CPU
             if key == ord('q'):
                 self.logger.info("User requested quit.")
                 self.running = False
                 break
 
-            # Small sleep to prevent 100% CPU
-            time.sleep(0.03)
+        if detection_thread and detection_thread.is_alive():
+            detection_thread.join(timeout=1)
 
         self.camera.release()
         cv2.destroyAllWindows()
