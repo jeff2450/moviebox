@@ -58,3 +58,79 @@
 [2026-06-20 09:39:13] [INFO] Align the QR code inside the green frame
 [2026-06-20 09:39:13] [INFO] Press 'q' in the camera window to quit
 [2026-06-20 09:39:13] [INFO] ==================================================
+[2026-06-24 09:45:56] [INFO] ==================================================
+[2026-06-24 09:45:56] [INFO] MOVIEBOX QR HUNTER — FILE MODE
+[2026-06-24 09:45:56] [INFO] ==================================================
+[2026-06-24 09:45:56] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 09:45:56] [INFO] Scanning image: sample_qr.png
+[2026-06-24 09:45:56] [INFO] QR data found: WIFI:S:MovieBox_Share;T:WPA;P:***REDACTED***;;
+[2026-06-24 09:45:56] [INFO] ==================================================
+[2026-06-24 09:45:56] [INFO] MOVIEBOX SHARE QR CODE DETECTED!
+[2026-06-24 09:45:56] [INFO] ==================================================
+[2026-06-24 09:45:56] [INFO] Network SSID: MovieBox_Share
+[2026-06-24 09:45:56] [INFO] Session output: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260624_094556
+[2026-06-24 09:45:56] [INFO] --------------------------------------------------
+[2026-06-24 09:45:56] [INFO] STEP:***REDACTED***
+[2026-06-24 09:45:56] [INFO]   SSID: MovieBox_Share
+[2026-06-24 09:45:56] [INFO] --------------------------------------------------
+[2026-06-24 09:45:58] [INFO] Please connect your computer to that WiFi network manually.
+[2026-06-24 09:46:00] [INFO] Waiting for network connection to stabilize...
+[2026-06-24 09:46:06] [INFO] Detected gateway: 192.168.100.1
+[2026-06-24 09:46:06] [INFO] Scanning 192.168.100.1 for HTTP file server...
+[2026-06-24 09:46:06] [INFO] Found server at http:***REDACTED***
+[2026-06-24 09:46:06] [INFO] Crawling server for media files...
+[2026-06-24 09:46:06] [INFO] Found 0 media file(s) via crawling
+[2026-06-24 09:46:06] [INFO] No media found via crawling. Trying brute force names...
+[2026-06-24 09:46:07] [WARNING] No media files found on server.
+[2026-06-24 09:46:07] [WARNING] No files were downloaded this session.
+[2026-06-24 09:46:07] [INFO] You can now disconnect from the MovieBox hotspot.
+[2026-06-24 09:46:07] [INFO] (The scanner will wait for the next QR code...)
+[2026-06-24 09:46:07] [INFO] Ready for next QR code...
+[2026-06-24 09:46:07] [INFO] --------------------------------------------------
+[2026-06-24 09:46:07] [INFO] ==================================================
+[2026-06-24 09:46:07] [INFO] DONE — Total files downloaded: 0
+[2026-06-24 09:46:07] [INFO] ==================================================
+[2026-06-24 09:46:31] [INFO] ==================================================
+[2026-06-24 09:46:31] [INFO] MOVIEBOX QR HUNTER
+[2026-06-24 09:46:31] [INFO] Platform: Windows 11
+[2026-06-24 09:46:31] [INFO] ==================================================
+[2026-06-24 09:46:31] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 09:46:32] [INFO] Camera initialized
+[2026-06-24 09:46:32] [INFO] ==================================================
+[2026-06-24 09:46:32] [INFO] MOVIEBOX QR HUNTER — RUNNING
+[2026-06-24 09:46:32] [INFO] Align the QR code inside the green frame
+[2026-06-24 09:46:32] [INFO] Press 'q' in the camera window to quit
+[2026-06-24 09:46:32] [INFO] ==================================================
+[2026-06-24 09:47:06] [INFO] ==================================================
+[2026-06-24 09:47:06] [INFO] MOVIEBOX QR HUNTER
+[2026-06-24 09:47:06] [INFO] Platform: Windows 11
+[2026-06-24 09:47:06] [INFO] ==================================================
+[2026-06-24 09:47:06] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\~\Movies
+[2026-06-24 09:47:06] [DEBUG] Loaded 0 existing file hashes
+[2026-06-24 09:47:06] [ERROR] Cannot open camera. Check camera_id or permissions.
+[2026-06-24 09:47:06] [ERROR] Could not start camera. Exiting.
+[2026-06-24 09:47:06] [INFO] ==================================================
+[2026-06-24 09:47:06] [INFO] SHUTDOWN — Total files downloaded: 0
+[2026-06-24 09:47:06] [INFO] ==================================================
+[2026-06-24 09:56:40] [INFO] ==================================================
+[2026-06-24 09:56:40] [INFO] MOVIEBOX QR HUNTER — FIXED EDITION
+[2026-06-24 09:56:40] [INFO] ==================================================
+[2026-06-24 09:56:40] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 09:56:40] [INFO] QR history: 0 unique QR codes tracked
+[2026-06-24 09:56:42] [INFO] Camera initialized
+[2026-06-24 09:56:42] [INFO] ==================================================
+[2026-06-24 09:56:42] [INFO] MOVIEBOX QR HUNTER — RUNNING
+[2026-06-24 09:56:42] [INFO] Align the QR code inside the green frame
+[2026-06-24 09:56:42] [INFO] Press 'q' in the camera window to quit
+[2026-06-24 09:56:42] [INFO] ==================================================
+[2026-06-24 10:01:35] [INFO] ==================================================
+[2026-06-24 10:01:35] [INFO] MOVIEBOX QR HUNTER — FIXED EDITION
+[2026-06-24 10:01:35] [INFO] ==================================================
+[2026-06-24 10:01:35] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 10:01:35] [INFO] QR history: 0 unique QR codes tracked
+[2026-06-24 10:01:36] [INFO] Camera initialized (ID: 0)
+[2026-06-24 10:01:36] [INFO] ==================================================
+[2026-06-24 10:01:36] [INFO] MOVIEBOX QR HUNTER — RUNNING
+[2026-06-24 10:01:36] [INFO] Hold QR code steady in the camera view
+[2026-06-24 10:01:36] [INFO] Press 'q' in the camera window to quit
+[2026-06-24 10:01:36] [INFO] ==================================================
