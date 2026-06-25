@@ -34,6 +34,34 @@ pip install -r requirements.txt
 python moviebox_hunter.py
 ```
 
+### Android / Termux
+
+MovieBox QR Hunter can run on Android through Termux. Android does not allow a
+plain command-line Python process to join WiFi networks directly, so the tool
+opens WiFi settings when possible and asks you to connect to the MovieBox
+hotspot manually before it discovers the server and downloads files.
+
+```bash
+pkg update
+pkg install python opencv zbar termux-api
+termux-setup-storage
+pip install -r requirements-android.txt
+python moviebox_hunter.py --output ~/storage/downloads/moviebox_captures
+```
+
+For live camera scanning, install the Termux:API Android app and run:
+
+```bash
+pkg install termux-api
+python moviebox_hunter.py
+```
+
+You can also scan a QR image saved on the phone:
+
+```bash
+python moviebox_hunter.py --file ~/storage/downloads/moviebox_qr.png
+```
+
 ### Development Install
 
 ```bash
@@ -45,9 +73,9 @@ pytest
 
 ## Requirements
 
-- Python 3.9+
+- Python 3.10+
 - Webcam (for QR scanning mode)
-- Windows 10/11, Linux, or macOS
+- Windows 10/11, Linux, macOS, or Android via Termux
 
 ## Dependencies
 
@@ -72,6 +100,9 @@ moviebox-hunter
 ```
 
 Align the QR code inside the green frame. Press `q` to quit.
+Camera mode uses a low-latency scan loop by default: it requests 30 FPS,
+keeps the camera buffer shallow, and checks the newest frame as soon as the
+QR detector is free.
 
 ### File Mode (scan a saved image)
 
@@ -137,6 +168,7 @@ options:
    - **Windows**: `netsh wlan` with auto-generated profile XML
    - **Linux**: `nmcli` (with `iw` fallback)
    - **macOS**: `networksetup`
+   - **Android/Termux**: opens WiFi settings when available, then detects the gateway after manual connection
 
 4. **Discover Server** — Probes common ports (80, 8080, 8000, 8888, 3000, 5000) and endpoints to find the MovieBox HTTP file server.
 
@@ -212,6 +244,7 @@ pytest tests/test_network_manager.py -v
 | Issue | Solution |
 |-------|----------|
 | Camera not found | Try `--camera 1` or check `cv2.VideoCapture(index)` |
+| Android camera not working | Install the Termux:API app plus `pkg install termux-api`, or use `--file` |
 | Cannot connect to WiFi | Run as Administrator (Windows) or with `sudo` (Linux) |
 | No server found | Verify gateway IP manually; some hotspots use non-standard IPs |
 | Downloads fail | Increase timeout with `--timeout 300` |

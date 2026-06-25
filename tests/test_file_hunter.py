@@ -69,9 +69,52 @@ class TestDiscoverServer:
         assert result.get("direct_video_url") is not None
 
     @responses.activate
+    def test_discovers_moviebox_transfer_endpoint(self, hunter, logger):
+        responses.add(
+            responses.GET, "http://192.168.43.1:8988/transfer/wifi_connect",
+            json={"items": []},
+            status=200,
+        )
+        result = hunter.discover_server("192.168.43.1", extra_endpoints=["/transfer/wifi_connect"])
+        assert result is not None
+        assert result["base_url"] == "http://192.168.43.1:8988"
+        assert result["endpoint"] == "/transfer/wifi_connect"
+
+    @responses.activate
+    def test_discovers_plain_json_service(self, hunter, logger):
+        responses.add(
+            responses.GET, "http://192.168.43.1:80/api/files",
+            json={"items": []},
+            status=200,
+        )
+        result = hunter.discover_server("192.168.43.1")
+        assert result is not None
+        assert result["base_url"] == "http://192.168.43.1:80"
+
+    @responses.activate
+    def test_discovers_server_from_port_sweep(self, hunter, logger):
+        responses.add(
+            responses.GET, "http://192.168.43.1:45678/",
+            body="<html><a href='movie.mp4'>movie.mp4</a></html>",
+            status=200,
+            content_type="text/html",
+        )
+        with patch.object(hunter, "_scan_open_ports", return_value=[45678]):
+            result = hunter.discover_server_by_port_sweep("192.168.43.1")
+        assert result is not None
+        assert result["base_url"] == "http://192.168.43.1:45678"
+
+    @responses.activate
     def test_invalid_ip_returns_none(self, hunter, logger):
         result = hunter.discover_server("not_an_ip")
         assert result is None
+
+    def test_port_scan_list_includes_configured_ranges_and_common_ports(self, logger):
+        config = DEFAULT_CONFIG.copy()
+        config["port_scan_ranges"] = [[3, 5], [5, 4]]
+        config["common_ports"] = [80, 5]
+        hunter = FileHunter(config, logger)
+        assert hunter._port_scan_list() == [3, 4, 5, 80]
 
 
 class TestCrawlAndDownload:

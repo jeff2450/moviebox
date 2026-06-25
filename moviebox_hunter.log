@@ -209,3 +209,293 @@
 [2026-06-24 10:13:22] [INFO] Hold QR code steady in the camera view
 [2026-06-24 10:13:22] [INFO] Press 'q' in the camera window to quit
 [2026-06-24 10:13:22] [INFO] ==================================================
+[2026-06-24 10:41:02] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 10:41:02] [INFO] Still processing; ignoring QR
+[2026-06-24 10:41:03] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 10:41:03] [INFO] Duplicate QR; skipping
+[2026-06-24 10:44:10] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 10:44:10] [INFO] Still processing; ignoring QR
+[2026-06-24 10:44:10] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 10:44:10] [INFO] Duplicate QR; skipping
+[2026-06-24 11:00:58] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:00:58] [INFO] Still processing; ignoring QR
+[2026-06-24 11:00:58] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:00:58] [INFO] Duplicate QR; skipping
+[2026-06-24 11:03:58] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:03:58] [INFO] Still processing; ignoring QR
+[2026-06-24 11:03:58] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:03:58] [INFO] Duplicate QR; skipping
+[2026-06-24 11:06:35] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:06:35] [INFO] ==================================================
+[2026-06-24 11:06:35] [INFO] MOVIEBOX SHARE QR CODE DETECTED
+[2026-06-24 11:06:35] [INFO] ==================================================
+[2026-06-24 11:06:35] [INFO] Network SSID: MovieBox_Share
+[2026-06-24 11:06:35] [INFO] Security:     WPA
+[2026-06-24 11:06:35] [INFO] Attempting auto-connect to SSID: MovieBox_Share
+[2026-06-24 11:06:36] [ERROR] netsh failed: Command '['netsh', 'wlan', 'connect', 'name=MovieBox_Share']' returned non-zero exit status 1.
+[2026-06-24 11:06:41] [INFO] Gateway detected: 192.168.100.1
+[2026-06-24 11:06:41] [INFO] Scanning for HTTP server at 192.168.100.1...
+[2026-06-24 11:06:41] [INFO] SUCCESS: Found server at http://192.168.100.1:80/ (HTTP 200)
+[2026-06-24 11:06:41] [INFO] Crawling http://192.168.100.1:80 for media files...
+[2026-06-24 11:06:42] [WARNING] No media files found on server.
+[2026-06-24 11:06:42] [WARNING] No files were downloaded this session.
+[2026-06-24 11:06:42] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260624_110635_1\report.json
+[2026-06-24 11:06:42] [INFO] Ready for next QR code.
+[2026-06-24 11:22:59] [INFO] ==================================================
+[2026-06-24 11:22:59] [INFO] MOVIEBOX QR HUNTER
+[2026-06-24 11:22:59] [INFO] ==================================================
+[2026-06-24 11:22:59] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:22:59] [INFO] QR history: 2 unique QR codes tracked
+[2026-06-24 11:23:03] [INFO] Camera initialized (ID: 0, attempt 1)
+[2026-06-24 11:23:03] [INFO] ==================================================
+[2026-06-24 11:23:03] [INFO] MOVIEBOX QR HUNTER - RUNNING
+[2026-06-24 11:23:03] [INFO] Hold QR code steady in the camera view
+[2026-06-24 11:23:03] [INFO] Press 'q' in the camera window to quit
+[2026-06-24 11:23:03] [INFO] ==================================================
+[2026-06-24 11:49:34] [INFO] ==================================================
+[2026-06-24 11:49:34] [INFO] MOVIEBOX QR HUNTER
+[2026-06-24 11:49:34] [INFO] ==================================================
+[2026-06-24 11:49:34] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:49:34] [INFO] QR history: 2 unique QR codes tracked
+[2026-06-24 11:49:38] [INFO] Camera initialized (ID: 0, attempt 1)
+[2026-06-24 11:49:38] [INFO] ==================================================
+[2026-06-24 11:49:38] [INFO] MOVIEBOX QR HUNTER - RUNNING
+[2026-06-24 11:49:38] [INFO] Hold QR code steady in the camera view
+[2026-06-24 11:49:38] [INFO] Press 'q' in the camera window to quit
+[2026-06-24 11:49:38] [INFO] ==================================================
+[2026-06-24 11:52:12] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:52:12] [INFO] Still processing; ignoring QR
+[2026-06-24 11:52:12] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:52:12] [INFO] Duplicate QR; skipping
+[2026-06-24 11:52:41] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:52:41] [INFO] Duplicate QR; skipping
+[2026-06-24 11:52:59] [INFO] ==================================================
+[2026-06-24 11:52:59] [INFO] MOVIEBOX QR HUNTER
+[2026-06-24 11:52:59] [INFO] ==================================================
+[2026-06-24 11:52:59] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:52:59] [INFO] QR history: 2 unique QR codes tracked
+[2026-06-24 11:53:03] [INFO] Camera initialized (ID: 0, attempt 1)
+[2026-06-24 11:53:03] [INFO] ==================================================
+[2026-06-24 11:53:03] [INFO] MOVIEBOX QR HUNTER - RUNNING
+[2026-06-24 11:53:03] [INFO] Hold QR code steady in the camera view
+[2026-06-24 11:53:03] [INFO] Press 'q' in the camera window to quit
+[2026-06-24 11:53:03] [INFO] ==================================================
+[2026-06-24 11:57:27] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:57:27] [INFO] Still processing; ignoring QR
+[2026-06-24 11:57:27] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:57:27] [INFO] Duplicate QR; skipping
+[2026-06-24 11:58:18] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:58:18] [INFO] Still processing; ignoring QR
+[2026-06-24 11:58:18] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 11:58:18] [INFO] Duplicate QR; skipping
+[2026-06-24 12:11:36] [INFO] ==================================================
+[2026-06-24 12:11:36] [INFO] MOVIEBOX QR HUNTER
+[2026-06-24 12:11:36] [INFO] ==================================================
+[2026-06-24 12:11:36] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 12:11:36] [INFO] QR history: 2 unique QR codes tracked
+[2026-06-24 12:11:40] [INFO] Camera initialized (ID: 0, attempt 1)
+[2026-06-24 12:11:40] [INFO] ==================================================
+[2026-06-24 12:11:40] [INFO] MOVIEBOX QR HUNTER - RUNNING
+[2026-06-24 12:11:40] [INFO] Hold QR code steady in the camera view
+[2026-06-24 12:11:40] [INFO] Press 'q' in the camera window to quit
+[2026-06-24 12:11:40] [INFO] ==================================================
+[2026-06-24 12:37:00] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 12:37:00] [INFO] Still processing; ignoring QR
+[2026-06-24 12:37:00] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-24 12:37:00] [INFO] Duplicate QR; skipping
+[2026-06-24 12:42:19] [INFO] ==================================================
+[2026-06-24 12:42:19] [INFO] MOVIEBOX QR HUNTER
+[2026-06-24 12:42:19] [INFO] ==================================================
+[2026-06-24 12:42:19] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\~\storage\downloads\moviebox_captures
+[2026-06-24 12:42:19] [INFO] QR history: 2 unique QR codes tracked
+[2026-06-24 12:42:24] [INFO] Camera initialized (ID: 0, attempt 1)
+[2026-06-24 12:42:24] [INFO] ==================================================
+[2026-06-24 12:42:24] [INFO] MOVIEBOX QR HUNTER - RUNNING
+[2026-06-24 12:42:24] [INFO] Hold QR code steady in the camera view
+[2026-06-24 12:42:24] [INFO] Press 'q' in the camera window to quit
+[2026-06-24 12:42:24] [INFO] ==================================================
+[2026-06-25 09:34:05] [INFO] ==================================================
+[2026-06-25 09:34:05] [INFO] MOVIEBOX QR HUNTER
+[2026-06-25 09:34:05] [INFO] ==================================================
+[2026-06-25 09:34:05] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 09:34:05] [INFO] QR history: 2 unique QR codes tracked
+[2026-06-25 09:34:10] [INFO] Camera initialized (ID: 0, attempt 1)
+[2026-06-25 09:34:10] [INFO] ==================================================
+[2026-06-25 09:34:10] [INFO] MOVIEBOX QR HUNTER - RUNNING
+[2026-06-25 09:34:10] [INFO] Hold QR code steady in the camera view
+[2026-06-25 09:34:10] [INFO] Press 'q' in the camera window to quit
+[2026-06-25 09:34:10] [INFO] ==================================================
+[2026-06-25 09:57:38] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 09:57:39] [INFO] Crawling https://h5.aoneroom.com for media files...
+[2026-06-25 09:57:58] [WARNING] No media files found on server.
+[2026-06-25 09:57:58] [WARNING] No files were downloaded this session.
+[2026-06-25 09:57:58] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260625_095739_1\report.json
+[2026-06-25 09:57:58] [INFO] Ready for next QR code.
+[2026-06-25 10:01:48] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:01:48] [INFO] Still processing; ignoring QR
+[2026-06-25 10:01:48] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:01:48] [INFO] Duplicate QR; skipping
+[2026-06-25 10:02:53] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:02:53] [INFO] ==================================================
+[2026-06-25 10:02:53] [INFO] MOVIEBOX WIFI HANDOFF QR DETECTED
+[2026-06-25 10:02:53] [INFO] ==================================================
+[2026-06-25 10:02:53] [INFO] Network SSID: DIRECT-3K-MOVIEBOX-W2CB
+[2026-06-25 10:02:53] [INFO] Device IP:    192.168.100.76
+[2026-06-25 10:02:53] [INFO] Attempting auto-connect to SSID: DIRECT-3K-MOVIEBOX-W2CB
+[2026-06-25 10:02:54] [INFO] SUCCESS: Connected to DIRECT-3K-MOVIEBOX-W2CB
+[2026-06-25 10:02:59] [INFO] Gateway detected: 192.168.49.1
+[2026-06-25 10:02:59] [INFO] Scanning for HTTP server at 192.168.100.76...
+[2026-06-25 10:04:05] [WARNING] No MovieBox server found at 192.168.100.76
+[2026-06-25 10:04:05] [WARNING] MovieBox IP did not respond; trying WiFi gateway.
+[2026-06-25 10:04:05] [INFO] Scanning for HTTP server at 192.168.49.1...
+[2026-06-25 10:04:05] [WARNING] No MovieBox server found at 192.168.49.1
+[2026-06-25 10:04:05] [ERROR] No MovieBox HTTP server found after connecting to hotspot.
+[2026-06-25 10:04:05] [WARNING] No files were downloaded this session.
+[2026-06-25 10:04:05] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260625_100253_1\report.json
+[2026-06-25 10:04:05] [INFO] Ready for next QR code.
+[2026-06-25 10:04:28] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:04:29] [INFO] ==================================================
+[2026-06-25 10:04:29] [INFO] MOVIEBOX WIFI HANDOFF QR DETECTED
+[2026-06-25 10:04:29] [INFO] ==================================================
+[2026-06-25 10:04:29] [INFO] Network SSID: DIRECT-3K-MOVIEBOX-W2CB
+[2026-06-25 10:04:29] [INFO] Device IP:    192.168.100.76
+[2026-06-25 10:04:29] [INFO] Attempting auto-connect to SSID: DIRECT-3K-MOVIEBOX-W2CB
+[2026-06-25 10:04:29] [ERROR] netsh failed: Command '['netsh', 'wlan', 'connect', 'name=DIRECT-3K-MOVIEBOX-W2CB']' returned non-zero exit status 1.
+[2026-06-25 10:04:38] [INFO] Gateway detected: 10.233.195.148
+[2026-06-25 10:04:38] [INFO] Scanning for HTTP server at 192.168.100.76...
+[2026-06-25 10:06:01] [WARNING] No MovieBox server found at 192.168.100.76
+[2026-06-25 10:06:01] [WARNING] MovieBox IP did not respond; trying WiFi gateway.
+[2026-06-25 10:06:01] [INFO] Scanning for HTTP server at 10.233.195.148...
+[2026-06-25 10:06:02] [WARNING] No MovieBox server found at 10.233.195.148
+[2026-06-25 10:06:02] [ERROR] No MovieBox HTTP server found after connecting to hotspot.
+[2026-06-25 10:06:02] [WARNING] No files were downloaded this session.
+[2026-06-25 10:06:02] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260625_100429_1\report.json
+[2026-06-25 10:06:02] [INFO] Ready for next QR code.
+[2026-06-25 10:10:04] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:10:04] [INFO] Still processing; ignoring QR
+[2026-06-25 10:10:04] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:10:04] [INFO] Duplicate QR; skipping
+[2026-06-25 10:12:59] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:12:59] [INFO] ==================================================
+[2026-06-25 10:12:59] [INFO] MOVIEBOX WIFI HANDOFF QR DETECTED
+[2026-06-25 10:12:59] [INFO] ==================================================
+[2026-06-25 10:12:59] [INFO] Network SSID: DIRECT-H5-MOVIEBOX-ELOB
+[2026-06-25 10:12:59] [INFO] Device IP:    192.168.100.76
+[2026-06-25 10:12:59] [INFO] Attempting auto-connect to SSID: DIRECT-H5-MOVIEBOX-ELOB
+[2026-06-25 10:13:03] [INFO] SUCCESS: Connected to DIRECT-H5-MOVIEBOX-ELOB
+[2026-06-25 10:13:08] [INFO] Gateway detected: 192.168.100.1
+[2026-06-25 10:13:08] [INFO] Scanning for HTTP server at 192.168.100.76...
+[2026-06-25 10:14:34] [WARNING] No MovieBox server found at 192.168.100.76
+[2026-06-25 10:14:34] [WARNING] MovieBox IP did not respond; trying WiFi gateway.
+[2026-06-25 10:14:34] [INFO] Scanning for HTTP server at 192.168.100.1...
+[2026-06-25 10:14:34] [WARNING] No MovieBox server found at 192.168.100.1
+[2026-06-25 10:14:35] [ERROR] No MovieBox HTTP server found after connecting to hotspot.
+[2026-06-25 10:14:35] [WARNING] No files were downloaded this session.
+[2026-06-25 10:14:35] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260625_101259_1\report.json
+[2026-06-25 10:14:35] [INFO] Ready for next QR code.
+[2026-06-25 10:16:24] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:16:24] [INFO] ==================================================
+[2026-06-25 10:16:24] [INFO] MOVIEBOX WIFI HANDOFF QR DETECTED
+[2026-06-25 10:16:24] [INFO] ==================================================
+[2026-06-25 10:16:24] [INFO] Network SSID: DIRECT-H5-MOVIEBOX-ELOB
+[2026-06-25 10:16:24] [INFO] Device IP:    192.168.100.76
+[2026-06-25 10:16:24] [INFO] Attempting auto-connect to SSID: DIRECT-H5-MOVIEBOX-ELOB
+[2026-06-25 10:16:29] [INFO] SUCCESS: Connected to DIRECT-H5-MOVIEBOX-ELOB
+[2026-06-25 10:16:34] [INFO] Gateway detected: 192.168.49.1
+[2026-06-25 10:16:34] [INFO] Scanning for HTTP server at 192.168.100.76...
+[2026-06-25 10:19:33] [WARNING] No MovieBox server found at 192.168.100.76
+[2026-06-25 10:19:33] [WARNING] MovieBox IP did not respond; trying WiFi gateway.
+[2026-06-25 10:19:33] [INFO] Scanning for HTTP server at 192.168.49.1...
+[2026-06-25 10:19:34] [WARNING] No MovieBox server found at 192.168.49.1
+[2026-06-25 10:19:34] [ERROR] No MovieBox HTTP server found after connecting to hotspot.
+[2026-06-25 10:19:34] [WARNING] No files were downloaded this session.
+[2026-06-25 10:19:34] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260625_101624_1\report.json
+[2026-06-25 10:19:34] [INFO] Ready for next QR code.
+[2026-06-25 10:26:12] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:26:12] [INFO] ==================================================
+[2026-06-25 10:26:12] [INFO] MOVIEBOX WIFI HANDOFF QR DETECTED
+[2026-06-25 10:26:12] [INFO] ==================================================
+[2026-06-25 10:26:12] [INFO] Network SSID: DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:26:12] [INFO] Device IP:    192.168.49.1
+[2026-06-25 10:26:12] [INFO] Attempting auto-connect to SSID: DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:26:17] [INFO] SUCCESS: Connected to DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:26:22] [INFO] Gateway detected: 192.168.49.1
+[2026-06-25 10:26:22] [INFO] Scanning for HTTP server at 192.168.49.1...
+[2026-06-25 10:29:17] [WARNING] No MovieBox server found at 192.168.49.1
+[2026-06-25 10:29:17] [ERROR] No MovieBox HTTP server found after connecting to hotspot.
+[2026-06-25 10:29:17] [WARNING] No files were downloaded this session.
+[2026-06-25 10:29:17] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260625_102612_1\report.json
+[2026-06-25 10:29:17] [INFO] Ready for next QR code.
+[2026-06-25 10:36:21] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:36:21] [INFO] Still processing; ignoring QR
+[2026-06-25 10:36:21] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:36:21] [INFO] Duplicate QR; skipping
+[2026-06-25 10:41:14] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:41:14] [INFO] Still processing; ignoring QR
+[2026-06-25 10:41:14] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:41:14] [INFO] Duplicate QR; skipping
+[2026-06-25 10:41:16] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:41:16] [INFO] Still processing; ignoring QR
+[2026-06-25 10:41:16] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:41:16] [INFO] Duplicate QR; skipping
+[2026-06-25 10:43:11] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:43:12] [INFO] ==================================================
+[2026-06-25 10:43:12] [INFO] MOVIEBOX WIFI HANDOFF QR DETECTED
+[2026-06-25 10:43:12] [INFO] ==================================================
+[2026-06-25 10:43:12] [INFO] Network SSID: DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:43:12] [INFO] Device IP:    192.168.49.1
+[2026-06-25 10:43:12] [INFO] Attempting auto-connect to SSID: DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:43:15] [INFO] SUCCESS: Connected to DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:43:20] [INFO] Gateway detected: 192.168.49.1
+[2026-06-25 10:43:20] [INFO] Scanning for HTTP server at 192.168.49.1...
+[2026-06-25 10:43:49] [WARNING] No MovieBox server found at 192.168.49.1
+[2026-06-25 10:43:49] [ERROR] No MovieBox HTTP server found after connecting to hotspot.
+[2026-06-25 10:43:49] [WARNING] No files were downloaded this session.
+[2026-06-25 10:43:49] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260625_104312_1\report.json
+[2026-06-25 10:43:49] [INFO] Ready for next QR code.
+[2026-06-25 10:49:53] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:49:53] [INFO] Still processing; ignoring QR
+[2026-06-25 10:49:53] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:49:53] [INFO] Duplicate QR; skipping
+[2026-06-25 10:50:15] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:50:15] [INFO] Still processing; ignoring QR
+[2026-06-25 10:50:15] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:50:15] [INFO] Duplicate QR; skipping
+[2026-06-25 10:52:32] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:52:33] [INFO] ==================================================
+[2026-06-25 10:52:33] [INFO] MOVIEBOX WIFI HANDOFF QR DETECTED
+[2026-06-25 10:52:33] [INFO] ==================================================
+[2026-06-25 10:52:33] [INFO] Network SSID: DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:52:33] [INFO] Device IP:    192.168.49.1
+[2026-06-25 10:52:33] [INFO] Attempting auto-connect to SSID: DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:52:34] [ERROR] netsh failed: Command '['netsh', 'wlan', 'connect', 'name=DIRECT-ZZ-MOVIEBOX-4RNS', 'ssid=DIRECT-ZZ-MOVIEBOX-4RNS', 'interface=WiFi']' returned non-zero exit status 1.
+[2026-06-25 10:52:34] [ERROR] The network specified by profile "DIRECT-ZZ-MOVIEBOX-4RNS" is not available to connect.
+[2026-06-25 10:52:35] [ERROR] SSID 'DIRECT-ZZ-MOVIEBOX-4RNS' is not visible to Windows right now.
+[2026-06-25 10:53:03] [ERROR] Still connected to 'unknown', not 'DIRECT-ZZ-MOVIEBOX-4RNS'.
+[2026-06-25 10:53:03] [ERROR] Failed to connect to MovieBox hotspot.
+[2026-06-25 10:53:03] [WARNING] No files were downloaded this session.
+[2026-06-25 10:53:03] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260625_105233_1\report.json
+[2026-06-25 10:53:03] [INFO] Ready for next QR code.
+[2026-06-25 10:53:09] [INFO] Storage initialized at C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures
+[2026-06-25 10:53:09] [INFO] ==================================================
+[2026-06-25 10:53:09] [INFO] MOVIEBOX WIFI HANDOFF QR DETECTED
+[2026-06-25 10:53:09] [INFO] ==================================================
+[2026-06-25 10:53:09] [INFO] Network SSID: DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:53:09] [INFO] Device IP:    192.168.49.1
+[2026-06-25 10:53:09] [INFO] Attempting auto-connect to SSID: DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:53:11] [INFO] SUCCESS: Connected to DIRECT-ZZ-MOVIEBOX-4RNS
+[2026-06-25 10:53:17] [INFO] Gateway detected: 10.228.48.243
+[2026-06-25 10:53:17] [INFO] Scanning for HTTP server at 192.168.49.1...
+[2026-06-25 10:53:45] [WARNING] No MovieBox server found at 192.168.49.1
+[2026-06-25 10:53:45] [WARNING] MovieBox IP did not respond; trying WiFi gateway.
+[2026-06-25 10:53:45] [INFO] Scanning for HTTP server at 10.228.48.243...
+[2026-06-25 10:54:13] [WARNING] No MovieBox server found at 10.228.48.243
+[2026-06-25 10:54:13] [WARNING] Common MovieBox ports did not respond; sweeping advertised device IP.
+[2026-06-25 10:54:13] [INFO] Sweeping TCP ports on 192.168.49.1 for hidden MovieBox service...
+[2026-06-25 10:54:30] [INFO] Open TCP port(s) on 192.168.49.1: 53, 9890
+[2026-06-25 10:54:30] [INFO] Scanning for HTTP server at 192.168.49.1...
+[2026-06-25 10:55:00] [WARNING] No MovieBox server found at 192.168.49.1
+[2026-06-25 10:55:00] [WARNING] No hidden service on advertised IP; sweeping WiFi gateway.
+[2026-06-25 10:55:00] [INFO] Sweeping TCP ports on 10.228.48.243 for hidden MovieBox service...
+[2026-06-25 10:55:16] [INFO] Open TCP port(s) on 10.228.48.243: 53, 9890
+[2026-06-25 10:55:16] [INFO] Scanning for HTTP server at 10.228.48.243...

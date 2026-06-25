@@ -8,7 +8,7 @@ import sys
 import os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
-from moviebox_hunter import NetworkManager, DEFAULT_CONFIG
+from moviebox_hunter import NetworkManager, DEFAULT_CONFIG, is_android_runtime
 
 
 @pytest.fixture
@@ -137,4 +137,21 @@ class TestPlatformDetection:
 
     def test_detects_platform(self, network):
         """NetworkManager should detect current platform."""
-        assert network.platform in ["Windows", "Linux", "Darwin"]
+        assert network.platform in ["Windows", "Linux", "Darwin", "Android"]
+
+    @patch("moviebox_hunter.is_android_runtime", return_value=True)
+    def test_android_platform_detection(self, _android, logger):
+        network = NetworkManager(DEFAULT_CONFIG, logger)
+        assert network.platform == "Android"
+
+    @patch("moviebox_hunter.is_android_runtime", return_value=True)
+    @patch("moviebox_hunter.NetworkManager._connect_android", return_value="192.168.43.1")
+    def test_android_uses_android_connect_path(self, connect_android, _android, network):
+        result = network.connect_to_hotspot({"ssid": "MovieBox", "password": "secret", "security": "WPA"})
+        assert result == "192.168.43.1"
+        connect_android.assert_called_once_with("MovieBox")
+
+
+class TestAndroidDetection:
+    def test_detection_returns_bool(self):
+        assert isinstance(is_android_runtime(), bool)

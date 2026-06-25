@@ -88,6 +88,22 @@ class TestHandleQR:
         # Should log warning and not crash
 
 
+class TestMovieBoxShareURL:
+    def test_parse_moviebox_share_url_keeps_transfer_endpoint(self):
+        hunter = MovieBoxHunter()
+        share = hunter._parse_moviebox_share_url(
+            "https://h5.aoneroom.com/download?type=/transfer/wifi_connect"
+            "&mb_wifi_ssid=DIRECT-ZZ-MOVIEBOX-4RNS"
+            "&mb_wifi_pwd=secret"
+            "&mb_ip=192.168.49.1"
+        )
+
+        assert share is not None
+        assert share["ssid"] == "DIRECT-ZZ-MOVIEBOX-4RNS"
+        assert share["ip"] == "192.168.49.1"
+        assert share["endpoint"] == "/transfer/wifi_connect"
+
+
 class TestSensitiveLogging:
     """Verify that passwords are not logged in plain text."""
 
