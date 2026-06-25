@@ -499,3 +499,8 @@
 [2026-06-25 10:55:00] [INFO] Sweeping TCP ports on 10.228.48.243 for hidden MovieBox service...
 [2026-06-25 10:55:16] [INFO] Open TCP port(s) on 10.228.48.243: 53, 9890
 [2026-06-25 10:55:16] [INFO] Scanning for HTTP server at 10.228.48.243...
+[2026-06-25 10:55:47] [WARNING] No MovieBox server found at 10.228.48.243
+[2026-06-25 10:55:47] [ERROR] No MovieBox HTTP server found after connecting to hotspot.
+[2026-06-25 10:55:47] [WARNING] No files were downloaded this session.
+[2026-06-25 10:55:47] [INFO] Report saved: C:\Users\JEFF-PC\Documents\moviebox.worktrees\copilot-worktree-2026-06-20T14-03-56\moviebox_captures\session_20260625_105309_1\report.json
+[2026-06-25 10:55:47] [INFO] Ready for next QR code.
